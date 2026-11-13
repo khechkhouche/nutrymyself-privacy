@@ -53,7 +53,7 @@
 <body>
 
 <h1>Politique de confidentialité — Nutry Myself</h1>
-<p><strong>Dernière mise à jour : 2 septembre 2026</strong></p>
+<p><strong>Dernière mise à jour : 13 novembre 2026</strong></p>
 
 <p>Cette politique de confidentialité décrit quelles données l'application mobile <strong>Nutry Myself</strong> (« l'application ») traite, pourquoi, et comment vous en gardez le contrôle. Elle s'applique à toute personne utilisant l'application, disponible sur Google Play.</p>
 
@@ -65,13 +65,16 @@
 <hr>
 
 <h2>1. Résumé en une phrase</h2>
-<p>Nutry Myself est conçue pour fonctionner sans collecter vos données personnelles : aucun compte n'est nécessaire, l'essentiel de l'application fonctionne hors ligne, et les seules exceptions décrites ci-dessous sont limitées, facultatives pour la plupart, et jamais utilisées à des fins publicitaires ou de revente.</p>
+<p>Nutry Myself est conçue pour garder vos données de santé sur votre téléphone : un compte (adresse e-mail ou compte Google) est nécessaire pour utiliser l'application, mais vos repas, votre poids, vos photos et votre profil ne quittent pas votre téléphone, sauf si vous activez la sauvegarde en ligne facultative, qui est chiffrée sur votre téléphone avant envoi. Les exceptions sont décrites ci-dessous ; elles ne servent jamais à des fins publicitaires ou de revente.</p>
 
-<h2>2. Aucune collecte de données personnelles vers nos serveurs</h2>
-<p>Nutry Myself ne dispose d'aucun serveur propre et ne collecte, n'enregistre ni ne transmet aucune donnée personnelle (prénom, âge, poids, objectif, historique d'utilisation) vers l'éditeur de l'application ou vers un quelconque tiers à des fins commerciales, publicitaires ou de revente. Aucune création de compte n'est nécessaire pour utiliser l'application.</p>
+<h2>2. Compte utilisateur et données stockées en ligne</h2>
+<p><strong>Compte.</strong> L'utilisation de Nutry Myself nécessite un compte : adresse e-mail avec mot de passe, ou compte Google. Le compte est géré par <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Authentication</a>, un service de Google. L'éditeur reçoit et conserve à ce titre votre adresse e-mail, un identifiant technique de compte et les dates de création et de connexion. Avec une connexion Google, seules l'adresse e-mail et l'identifiant du compte Google sont transmises, jamais votre mot de passe Google. Les mots de passe créés dans l'application sont gérés par Firebase sous forme chiffrée : l'éditeur n'y a pas accès. Une adresse e-mail doit être confirmée par un lien envoyé par courrier électronique.</p>
+<p><strong>Essai gratuit, un seul par personne et par appareil.</strong> Pour empêcher qu'un même appareil bénéficie plusieurs fois de l'essai gratuit, une empreinte à sens unique (SHA-256) d'un identifiant technique de l'appareil est enregistrée avec l'identifiant de compte dans une base <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Cloud Firestore</a> (Google), hébergée en Europe (Paris). Cette empreinte ne permet pas de retrouver l'identifiant de l'appareil. Elle est conservée, y compris après la suppression du compte, pour cette seule finalité de prévention de la fraude à l'essai gratuit (intérêt légitime de l'éditeur), et n'est jamais utilisée à d'autres fins.</p>
+<p><strong>Sauvegarde en ligne (facultative).</strong> Si vous l'activez dans Réglages &gt; Mon compte, vos données (profil, poids, repas, planning, historique, réglages ; <em>sans les photos</em>) sont compressées puis <strong>chiffrées sur votre téléphone</strong> (AES-256) avec une clé générée par l'application ou un mot de passe que vous choisissez, avant d'être envoyées dans un espace Cloud Firestore réservé à votre compte. L'éditeur et Google ne peuvent pas les lire : la clé ou le mot de passe ne quitte jamais votre téléphone, et son oubli rend la sauvegarde irrécupérable. Cette sauvegarde permet de retrouver vos données sur un autre téléphone en vous connectant avec le même compte.</p>
+<p>En dehors de ces éléments, aucune donnée personnelle (poids, repas, photos, objectifs, historique d'utilisation) n'est transmise à l'éditeur ni à un tiers à des fins commerciales, publicitaires ou de revente.</p>
 
 <h2>3. Où sont stockées vos données</h2>
-<p>Sauf les exceptions décrites aux sections 4 à 6 ci-dessous, toutes vos données (prénom, âge, poids, objectifs, suivi de poids, planning de repas, recettes favorites, liste de courses, journal alimentaire, photos de repas, historique de jeûne) sont stockées <strong>uniquement en local, sur votre téléphone</strong>. Elles ne transitent par aucun serveur et ne sont accessibles à personne d'autre que vous.</p>
+<p>Sauf les exceptions décrites aux sections 2 et 4 à 6, toutes vos données (prénom, âge, poids, objectifs, suivi de poids, planning de repas, recettes favorites, liste de courses, journal alimentaire, photos de repas, historique de jeûne) sont stockées <strong>uniquement en local, sur votre téléphone</strong>. Elles ne transitent par aucun serveur et ne sont accessibles à personne d'autre que vous.</p>
 <p>Désinstaller l'application supprime définitivement l'ensemble de ces données stockées sur votre téléphone. Vous pouvez également réinitialiser votre profil à tout moment depuis les Réglages de l'application, sans désinstaller.</p>
 
 <h2>4. Scan de code-barres — la seule fonctionnalité connectée par défaut</h2>
@@ -84,7 +87,7 @@
 <p>Si vous l'activez explicitement dans les Réglages de l'application (désactivé par défaut), votre poids et vos séances d'exercice sont transmis à l'application Health Connect installée sur votre téléphone, afin que d'autres applications de santé compatibles puissent les lire si vous le souhaitez. Nutry Myself lit également, dans l'autre sens et avec la même autorisation, le nombre de pas quotidien déjà enregistré dans Health Connect (par exemple par une montre connectée ou une autre application de santé), uniquement pour l'afficher dans les statistiques d'activité de Nutry Myself, à titre informatif. Cet échange, dans les deux sens, <strong>reste local à votre appareil</strong> — rien n'est envoyé sur Internet à cette occasion — mais les données quittent alors, ou entrent dans, le stockage propre à Nutry Myself selon le sens de l'échange. Vous gérez à tout moment quelles applications ont accès à ces données depuis les réglages de Health Connect lui-même, indépendamment de Nutry Myself.</p>
 
 <h2>7. Abonnement — paiement entièrement géré par Google Play</h2>
-<p>Nutry Myself propose un abonnement payant, avec un essai gratuit de 7 jours. <strong>L'ensemble du paiement est géré directement par Google Play</strong> — l'application et son éditeur n'ont accès à aucun moment à votre numéro de carte bancaire ni à aucune autre coordonnée de paiement, qui restent uniquement connues de Google.</p>
+<p>Nutry Myself propose un abonnement payant, avec un essai gratuit de 7 jours, proposé une seule fois par personne et par appareil (voir section 2). <strong>L'ensemble du paiement est géré directement par Google Play</strong> — l'application et son éditeur n'ont accès à aucun moment à votre numéro de carte bancaire ni à aucune autre coordonnée de paiement, qui restent uniquement connues de Google.</p>
 <p>L'application reçoit uniquement de Google Play une information technique limitée : le statut de votre abonnement (actif ou non), nécessaire pour savoir si l'accès aux fonctionnalités doit être débloqué. Aucune autre donnée liée à votre paiement ne transite par l'application.</p>
 <p>La gestion de votre abonnement (annulation, changement de moyen de paiement, historique de facturation) se fait entièrement depuis Google Play, indépendamment de Nutry Myself — consultez la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">politique de confidentialité de Google Play</a> pour savoir comment Google traite ces informations de paiement.</p>
 
@@ -99,8 +102,13 @@
     <li>Le scanner de code-barres, l'appareil photo et Health Connect ne s'activent jamais automatiquement — chacun nécessite une action explicite de votre part.</li>
     <li>Vous pouvez réinitialiser vos données de profil à tout moment depuis les Réglages de l'application.</li>
     <li>Désinstaller l'application supprime définitivement l'ensemble des données stockées sur votre téléphone.</li>
-    <li>Si vous résidez dans l'Union européenne, vous disposez des droits d'accès, de rectification et de suppression prévus par le RGPD — étant donné qu'aucune donnée personnelle n'est stockée par l'éditeur de l'application (voir section 2), ces droits s'exercent directement sur votre téléphone, sans nécessiter de démarche auprès de l'éditeur.</li>
+    <li>Vous pouvez supprimer votre compte et votre sauvegarde en ligne à tout moment (voir ci-dessous).</li>
+    <li>Si vous résidez dans l'Union européenne, vous disposez des droits d'accès, de rectification, de suppression, de limitation, d'opposition et de portabilité prévus par le RGPD. Les données de santé stockées sur votre téléphone sont sous votre seul contrôle ; pour les données de compte décrites à la section 2, vous pouvez exercer ces droits depuis l'application (suppression du compte) ou en écrivant à l'adresse de contact ci-dessous.</li>
 </ul>
+
+<h3 id="suppression-compte">Supprimer votre compte et vos données en ligne</h3>
+<p><strong>Depuis l'application :</strong> Réglages &gt; Mon compte &gt; Supprimer mon compte. Votre compte et votre sauvegarde en ligne sont alors supprimés définitivement. Les données stockées sur votre téléphone ne sont pas effacées (désinstallez l'application ou réinitialisez votre profil pour les supprimer). L'abonnement se résilie séparément dans Google Play.</p>
+<p><strong>Sans accès à l'application :</strong> écrivez à <strong>nutrymyself@gmail.com</strong> depuis l'adresse e-mail du compte en indiquant « Suppression de compte » ; la demande est traitée dans un délai maximal de 30 jours. Seule l'empreinte d'appareil décrite à la section 2 est conservée, pour la finalité qui y est indiquée.</p>
 
 <h2>11. Âge minimum</h2>
 <p>Nutry Myself n'est pas conçue pour les enfants et ne collecte sciemment aucune donnée auprès de personnes de moins de 16 ans — l'âge de consentement numérique par défaut prévu par le RGPD.</p>
